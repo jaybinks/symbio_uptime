@@ -42,19 +42,19 @@
     "url": "https://myportal.symbionetworks.com",
     "icon": "https://icons.duckduckgo.com/ip3/myportal.symbionetworks.com.ico",
     "slug": "symbio-connect-my-portal",
-    "status": "down",
+    "status": "up",
     "uptime": "99.99%",
-    "uptimeDay": "99.94%",
-    "uptimeWeek": "99.99%",
-    "uptimeMonth": "100.00%",
+    "uptimeDay": "99.63%",
+    "uptimeWeek": "99.95%",
+    "uptimeMonth": "99.99%",
     "uptimeYear": "100.00%",
-    "time": 1928,
-    "timeDay": 1592,
-    "timeWeek": 1900,
-    "timeMonth": 2188,
-    "timeYear": 2028,
+    "time": 1930,
+    "timeDay": 1739,
+    "timeWeek": 1939,
+    "timeMonth": 2192,
+    "timeYear": 2029,
     "dailyMinutesDown": {
-      "2026-12-12": 1
+      "2026-12-12": 5
     }
   },
   {
@@ -148,7 +148,7 @@
     "timeMonth": 658,
     "timeYear": 518,
     "dailyMinutesDown": {
-      "2026-12-12": 1016,
+      "2026-12-12": 1021,
       "2026-12-11": 1440,
       "2026-12-10": 1440,
       "2026-12-09": 1440,
@@ -409,7 +409,7 @@
     "timeMonth": 1197,
     "timeYear": 1352,
     "dailyMinutesDown": {
-      "2026-12-12": 1016,
+      "2026-12-12": 1021,
       "2026-12-11": 1440,
       "2026-12-10": 1440,
       "2026-12-09": 1440,
@@ -781,17 +781,17 @@
     "url": "https://api-octane.telcoinabox.com.au",
     "icon": "https://icons.duckduckgo.com/ip3/api-octane.telcoinabox.com.au.ico",
     "slug": "tiab-octane-api",
-    "status": "down",
+    "status": "up",
     "uptime": "99.60%",
-    "uptimeDay": "99.97%",
-    "uptimeWeek": "100.00%",
-    "uptimeMonth": "100.00%",
+    "uptimeDay": "99.64%",
+    "uptimeWeek": "99.95%",
+    "uptimeMonth": "99.99%",
     "uptimeYear": "99.75%",
-    "time": 1701,
-    "timeDay": 416,
-    "timeWeek": 472,
-    "timeMonth": 958,
-    "timeYear": 1531,
+    "time": 1700,
+    "timeDay": 462,
+    "timeWeek": 485,
+    "timeMonth": 953,
+    "timeYear": 1529,
     "dailyMinutesDown": {
       "2026-01-14": 36,
       "2026-01-20": 186,
@@ -813,7 +813,7 @@
       "2026-07-13": 51,
       "2026-08-18": 92,
       "2026-09-16": 27,
-      "2026-12-12": 0
+      "2026-12-12": 5
     }
   },
   {
