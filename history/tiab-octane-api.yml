@@ -1,7 +1,7 @@
 url: https://api-octane.telcoinabox.com.au
-status: up
-code: 200
-responseTime: 919
-lastUpdated: 2026-12-14T16:49:36.693Z
+status: down
+code: 403
+responseTime: 113
+lastUpdated: 2026-12-14T17:43:19.389Z
 startTime: 2024-12-29T02:21:13.250Z
 generator: Upptime <https://github.com/upptime/upptime>
