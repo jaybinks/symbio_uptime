@@ -1,7 +1,7 @@
 url: https://api.symbionetworks.com/v3/common/titles
-status: down
-code: 403
-responseTime: 622
-lastUpdated: 2026-12-18T14:40:53.546Z
+status: up
+code: 401
+responseTime: 656
+lastUpdated: 2026-12-18T14:47:20.042Z
 startTime: 2024-12-28T00:23:02.224Z
 generator: Upptime <https://github.com/upptime/upptime>
