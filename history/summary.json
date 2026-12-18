@@ -42,19 +42,19 @@
     "url": "https://myportal.symbionetworks.com",
     "icon": "https://icons.duckduckgo.com/ip3/myportal.symbionetworks.com.ico",
     "slug": "symbio-connect-my-portal",
-    "status": "down",
+    "status": "up",
     "uptime": "99.99%",
-    "uptimeDay": "99.95%",
-    "uptimeWeek": "99.99%",
-    "uptimeMonth": "100.00%",
+    "uptimeDay": "99.19%",
+    "uptimeWeek": "99.88%",
+    "uptimeMonth": "99.97%",
     "uptimeYear": "100.00%",
-    "time": 1897,
-    "timeDay": 1734,
-    "timeWeek": 1755,
-    "timeMonth": 1938,
-    "timeYear": 2013,
+    "time": 1913,
+    "timeDay": 2844,
+    "timeWeek": 1956,
+    "timeMonth": 2064,
+    "timeYear": 2035,
     "dailyMinutesDown": {
-      "2026-12-18": 1
+      "2026-12-18": 12
     }
   },
   {
@@ -374,7 +374,7 @@
       "2026-05-07": 1440,
       "2026-05-06": 1377,
       "2026-12-17": 1436,
-      "2026-12-18": 441
+      "2026-12-18": 453
     }
   },
   {
@@ -404,7 +404,7 @@
     "icon": "https://icons.duckduckgo.com/ip3/tiab-identity.telcoinabox.com.au.ico",
     "slug": "tiab-identity",
     "status": "down",
-    "uptime": "28.50%",
+    "uptime": "28.49%",
     "uptimeDay": "0.00%",
     "uptimeWeek": "0.00%",
     "uptimeMonth": "1.38%",
@@ -415,7 +415,7 @@
     "timeMonth": 1178,
     "timeYear": 1349,
     "dailyMinutesDown": {
-      "2026-12-18": 443,
+      "2026-12-18": 455,
       "2026-12-17": 1440,
       "2026-12-16": 1440,
       "2026-12-15": 1440,
