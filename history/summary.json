@@ -42,19 +42,19 @@
     "url": "https://myportal.symbionetworks.com",
     "icon": "https://icons.duckduckgo.com/ip3/myportal.symbionetworks.com.ico",
     "slug": "symbio-connect-my-portal",
-    "status": "down",
+    "status": "up",
     "uptime": "99.99%",
-    "uptimeDay": "99.60%",
+    "uptimeDay": "99.55%",
     "uptimeWeek": "99.94%",
     "uptimeMonth": "99.99%",
     "uptimeYear": "100.00%",
-    "time": 1912,
-    "timeDay": 3427,
-    "timeWeek": 1914,
-    "timeMonth": 2028,
-    "timeYear": 2032,
+    "time": 1913,
+    "timeDay": 3266,
+    "timeWeek": 1926,
+    "timeMonth": 2034,
+    "timeYear": 2034,
     "dailyMinutesDown": {
-      "2026-12-19": 6
+      "2026-12-19": 7
     }
   },
   {
@@ -62,17 +62,17 @@
     "url": "https://api.symbionetworks.com/v3/common/titles",
     "icon": "https://icons.duckduckgo.com/ip3/api.symbionetworks.com.ico",
     "slug": "symbio-api",
-    "status": "down",
+    "status": "up",
     "uptime": "100.00%",
-    "uptimeDay": "99.61%",
+    "uptimeDay": "99.56%",
     "uptimeWeek": "99.94%",
     "uptimeMonth": "99.99%",
     "uptimeYear": "100.00%",
-    "time": 733,
-    "timeDay": 654,
-    "timeWeek": 613,
-    "timeMonth": 631,
-    "timeYear": 748,
+    "time": 732,
+    "timeDay": 623,
+    "timeWeek": 608,
+    "timeMonth": 628,
+    "timeYear": 747,
     "dailyMinutesDown": {
       "2026-12-19": 6
     }
@@ -82,16 +82,16 @@
     "url": "https://portal.advancedpbx.com.au/portal/",
     "icon": "https://icons.duckduckgo.com/ip3/portal.advancedpbx.com.au.ico",
     "slug": "advance-pbx-portal",
-    "status": "down",
+    "status": "up",
     "uptime": "99.59%",
-    "uptimeDay": "99.95%",
+    "uptimeDay": "99.90%",
     "uptimeWeek": "99.99%",
     "uptimeMonth": "100.00%",
     "uptimeYear": "99.20%",
     "time": 834,
-    "timeDay": 879,
-    "timeWeek": 856,
-    "timeMonth": 832,
+    "timeDay": 821,
+    "timeWeek": 849,
+    "timeMonth": 828,
     "timeYear": 827,
     "dailyMinutesDown": {
       "2026-06-03": 198,
@@ -131,7 +131,7 @@
       "2026-09-01": 0,
       "2026-10-31": 972,
       "2026-10-30": 580,
-      "2026-12-19": 1
+      "2026-12-19": 2
     }
   },
   {
@@ -139,16 +139,16 @@
     "url": "https://octane.telcoinabox.com/tiab/Login",
     "icon": "https://icons.duckduckgo.com/ip3/octane.telcoinabox.com.ico",
     "slug": "octane-tiab",
-    "status": "up",
+    "status": "down",
     "uptime": "68.49%",
-    "uptimeDay": "0.18%",
+    "uptimeDay": "0.25%",
     "uptimeWeek": "0.12%",
     "uptimeMonth": "1.41%",
     "uptimeYear": "37.78%",
-    "time": 428,
-    "timeDay": 375,
-    "timeWeek": 466,
-    "timeMonth": 564,
+    "time": 429,
+    "timeDay": 396,
+    "timeWeek": 467,
+    "timeMonth": 562,
     "timeYear": 523,
     "dailyMinutesDown": {
       "2026-12-16": 1436,
@@ -378,7 +378,7 @@
       "2026-05-06": 1377,
       "2026-12-17": 1436,
       "2026-12-18": 1436,
-      "2026-12-19": 227
+      "2026-12-19": 228
     }
   },
   {
@@ -419,7 +419,7 @@
     "timeMonth": 1162,
     "timeYear": 1350,
     "dailyMinutesDown": {
-      "2026-12-19": 228,
+      "2026-12-19": 229,
       "2026-12-18": 1440,
       "2026-12-17": 1440,
       "2026-12-16": 1440,
@@ -791,17 +791,17 @@
     "url": "https://api-octane.telcoinabox.com.au",
     "icon": "https://icons.duckduckgo.com/ip3/api-octane.telcoinabox.com.au.ico",
     "slug": "tiab-octane-api",
-    "status": "down",
+    "status": "up",
     "uptime": "99.60%",
-    "uptimeDay": "99.97%",
-    "uptimeWeek": "99.76%",
-    "uptimeMonth": "99.95%",
+    "uptimeDay": "99.89%",
+    "uptimeWeek": "99.75%",
+    "uptimeMonth": "99.94%",
     "uptimeYear": "99.74%",
     "time": 1580,
-    "timeDay": 421,
-    "timeWeek": 823,
-    "timeMonth": 922,
-    "timeYear": 1474,
+    "timeDay": 444,
+    "timeWeek": 817,
+    "timeMonth": 918,
+    "timeYear": 1472,
     "dailyMinutesDown": {
       "2026-01-14": 36,
       "2026-01-20": 186,
@@ -824,7 +824,7 @@
       "2026-08-18": 92,
       "2026-09-16": 27,
       "2026-12-16": 24,
-      "2026-12-19": 0
+      "2026-12-19": 2
     }
   },
   {
