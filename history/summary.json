@@ -42,19 +42,19 @@
     "url": "https://myportal.symbionetworks.com",
     "icon": "https://icons.duckduckgo.com/ip3/myportal.symbionetworks.com.ico",
     "slug": "symbio-connect-my-portal",
-    "status": "up",
+    "status": "down",
     "uptime": "99.98%",
-    "uptimeDay": "98.36%",
-    "uptimeWeek": "99.77%",
+    "uptimeDay": "98.43%",
+    "uptimeWeek": "99.78%",
     "uptimeMonth": "99.95%",
     "uptimeYear": "100.00%",
-    "time": 1915,
-    "timeDay": 1683,
-    "timeWeek": 1946,
-    "timeMonth": 1938,
-    "timeYear": 2017,
+    "time": 1913,
+    "timeDay": 1614,
+    "timeWeek": 1921,
+    "timeMonth": 1926,
+    "timeYear": 2014,
     "dailyMinutesDown": {
-      "2026-12-23": 24
+      "2026-12-23": 23
     }
   },
   {
@@ -62,19 +62,19 @@
     "url": "https://api.symbionetworks.com/v3/common/titles",
     "icon": "https://icons.duckduckgo.com/ip3/api.symbionetworks.com.ico",
     "slug": "symbio-api",
-    "status": "up",
+    "status": "down",
     "uptime": "100.00%",
-    "uptimeDay": "98.39%",
-    "uptimeWeek": "99.77%",
+    "uptimeDay": "98.46%",
+    "uptimeWeek": "99.78%",
     "uptimeMonth": "99.95%",
     "uptimeYear": "100.00%",
     "time": 721,
-    "timeDay": 625,
-    "timeWeek": 653,
-    "timeMonth": 635,
+    "timeDay": 633,
+    "timeWeek": 655,
+    "timeMonth": 636,
     "timeYear": 741,
     "dailyMinutesDown": {
-      "2026-12-23": 24
+      "2026-12-23": 23
     }
   },
   {
@@ -82,10 +82,10 @@
     "url": "https://portal.advancedpbx.com.au/portal/",
     "icon": "https://icons.duckduckgo.com/ip3/portal.advancedpbx.com.au.ico",
     "slug": "advance-pbx-portal",
-    "status": "up",
+    "status": "down",
     "uptime": "99.59%",
-    "uptimeDay": "99.87%",
-    "uptimeWeek": "99.98%",
+    "uptimeDay": "99.95%",
+    "uptimeWeek": "99.99%",
     "uptimeMonth": "100.00%",
     "uptimeYear": "99.20%",
     "time": 830,
@@ -131,7 +131,7 @@
       "2026-09-01": 0,
       "2026-10-31": 972,
       "2026-10-30": 580,
-      "2026-12-23": 2
+      "2026-12-23": 1
     }
   },
   {
@@ -139,17 +139,17 @@
     "url": "https://octane.telcoinabox.com/tiab/Login",
     "icon": "https://icons.duckduckgo.com/ip3/octane.telcoinabox.com.ico",
     "slug": "octane-tiab",
-    "status": "down",
+    "status": "up",
     "uptime": "68.07%",
-    "uptimeDay": "2.17%",
-    "uptimeWeek": "0.58%",
+    "uptimeDay": "2.23%",
+    "uptimeWeek": "0.59%",
     "uptimeMonth": "1.52%",
     "uptimeYear": "36.55%",
-    "time": 442,
-    "timeDay": 429,
-    "timeWeek": 432,
-    "timeMonth": 502,
-    "timeYear": 521,
+    "time": 392,
+    "timeDay": 404,
+    "timeWeek": 425,
+    "timeMonth": 497,
+    "timeYear": 520,
     "dailyMinutesDown": {
       "2026-12-16": 1436,
       "2026-12-15": 1440,
@@ -382,7 +382,7 @@
       "2026-12-20": 1437,
       "2026-12-21": 1437,
       "2026-12-22": 1423,
-      "2026-12-23": 941
+      "2026-12-23": 976
     }
   },
   {
@@ -423,7 +423,7 @@
     "timeMonth": 1160,
     "timeYear": 1348,
     "dailyMinutesDown": {
-      "2026-12-23": 954,
+      "2026-12-23": 990,
       "2026-12-22": 1440,
       "2026-12-21": 1440,
       "2026-12-20": 1440,
@@ -795,17 +795,17 @@
     "url": "https://api-octane.telcoinabox.com.au",
     "icon": "https://icons.duckduckgo.com/ip3/api-octane.telcoinabox.com.au.ico",
     "slug": "tiab-octane-api",
-    "status": "up",
+    "status": "down",
     "uptime": "99.60%",
-    "uptimeDay": "99.87%",
-    "uptimeWeek": "99.98%",
-    "uptimeMonth": "99.94%",
+    "uptimeDay": "99.97%",
+    "uptimeWeek": "100.00%",
+    "uptimeMonth": "99.95%",
     "uptimeYear": "99.74%",
-    "time": 1496,
-    "timeDay": 452,
-    "timeWeek": 463,
-    "timeMonth": 807,
-    "timeYear": 1421,
+    "time": 1494,
+    "timeDay": 420,
+    "timeWeek": 453,
+    "timeMonth": 800,
+    "timeYear": 1418,
     "dailyMinutesDown": {
       "2026-01-14": 36,
       "2026-01-20": 186,
@@ -828,7 +828,7 @@
       "2026-08-18": 92,
       "2026-09-16": 27,
       "2026-12-16": 24,
-      "2026-12-23": 2
+      "2026-12-23": 0
     }
   },
   {
@@ -837,11 +837,11 @@
     "icon": "https://icons.duckduckgo.com/ip3/null.ico",
     "slug": "sonar-mvp02nz-symbionetworks-com",
     "status": "up",
-    "uptime": "19.90%",
+    "uptime": "19.91%",
     "uptimeDay": "100.00%",
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
-    "uptimeYear": "12.16%",
+    "uptimeYear": "12.17%",
     "time": 129,
     "timeDay": 168,
     "timeWeek": 125,
