@@ -82,16 +82,16 @@
     "url": "https://portal.advancedpbx.com.au/portal/",
     "icon": "https://icons.duckduckgo.com/ip3/portal.advancedpbx.com.au.ico",
     "slug": "advance-pbx-portal",
-    "status": "down",
+    "status": "up",
     "uptime": "99.60%",
-    "uptimeDay": "99.93%",
-    "uptimeWeek": "99.99%",
-    "uptimeMonth": "100.00%",
+    "uptimeDay": "99.76%",
+    "uptimeWeek": "99.97%",
+    "uptimeMonth": "99.99%",
     "uptimeYear": "99.20%",
     "time": 829,
-    "timeDay": 766,
-    "timeWeek": 744,
-    "timeMonth": 794,
+    "timeDay": 741,
+    "timeWeek": 741,
+    "timeMonth": 792,
     "timeYear": 821,
     "dailyMinutesDown": {
       "2026-06-03": 198,
@@ -131,7 +131,7 @@
       "2026-09-01": 0,
       "2026-10-31": 972,
       "2026-10-30": 580,
-      "2026-12-25": 1
+      "2026-12-25": 3
     }
   },
   {
@@ -384,7 +384,7 @@
       "2026-12-22": 1423,
       "2026-12-23": 1425,
       "2026-12-24": 1438,
-      "2026-12-25": 207
+      "2026-12-25": 210
     }
   },
   {
@@ -395,8 +395,8 @@
     "status": "down",
     "uptime": "99.83%",
     "uptimeDay": "0.00%",
-    "uptimeWeek": "83.84%",
-    "uptimeMonth": "96.28%",
+    "uptimeWeek": "83.80%",
+    "uptimeMonth": "96.27%",
     "uptimeYear": "99.68%",
     "time": 644,
     "timeDay": 624,
@@ -406,7 +406,7 @@
     "dailyMinutesDown": {
       "2026-08-11": 28,
       "2026-09-01": 23,
-      "2026-12-25": 207,
+      "2026-12-25": 211,
       "2026-12-24": 1422
     }
   },
@@ -427,7 +427,7 @@
     "timeMonth": 1146,
     "timeYear": 1347,
     "dailyMinutesDown": {
-      "2026-12-25": 207,
+      "2026-12-25": 211,
       "2026-12-24": 1440,
       "2026-12-23": 1440,
       "2026-12-22": 1440,
