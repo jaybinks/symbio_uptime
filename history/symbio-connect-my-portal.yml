@@ -1,7 +1,7 @@
 url: https://myportal.symbionetworks.com
-status: up
-code: 200
-responseTime: 2988
-lastUpdated: 2026-12-28T09:51:28.179Z
+status: down
+code: 403
+responseTime: 843
+lastUpdated: 2026-12-28T22:08:48.627Z
 startTime: 2024-12-28T00:33:58.976Z
 generator: Upptime <https://github.com/upptime/upptime>
