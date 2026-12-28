@@ -43,10 +43,10 @@
     "icon": "https://icons.duckduckgo.com/ip3/myportal.symbionetworks.com.ico",
     "slug": "symbio-connect-my-portal",
     "status": "up",
-    "uptime": "99.98%",
-    "uptimeDay": "99.53%",
-    "uptimeWeek": "99.77%",
-    "uptimeMonth": "99.95%",
+    "uptime": "99.99%",
+    "uptimeDay": "100.00%",
+    "uptimeWeek": "99.83%",
+    "uptimeMonth": "99.96%",
     "uptimeYear": "100.00%",
     "time": 1915,
     "timeDay": 1790,
@@ -54,8 +54,7 @@
     "timeMonth": 1877,
     "timeYear": 2005,
     "dailyMinutesDown": {
-      "2026-12-23": 17,
-      "2026-12-27": 7
+      "2026-12-23": 17
     }
   },
   {
@@ -65,9 +64,9 @@
     "slug": "symbio-api",
     "status": "up",
     "uptime": "100.00%",
-    "uptimeDay": "99.55%",
-    "uptimeWeek": "99.77%",
-    "uptimeMonth": "99.95%",
+    "uptimeDay": "100.00%",
+    "uptimeWeek": "99.84%",
+    "uptimeMonth": "99.96%",
     "uptimeYear": "100.00%",
     "time": 720,
     "timeDay": 643,
@@ -75,8 +74,7 @@
     "timeMonth": 637,
     "timeYear": 735,
     "dailyMinutesDown": {
-      "2026-12-23": 17,
-      "2026-12-27": 6
+      "2026-12-23": 17
     }
   },
   {
@@ -86,12 +84,12 @@
     "slug": "advance-pbx-portal",
     "status": "up",
     "uptime": "99.60%",
-    "uptimeDay": "99.89%",
-    "uptimeWeek": "99.98%",
+    "uptimeDay": "100.00%",
+    "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
     "uptimeYear": "99.20%",
     "time": 835,
-    "timeDay": 748,
+    "timeDay": 738,
     "timeWeek": 831,
     "timeMonth": 820,
     "timeYear": 826,
@@ -132,8 +130,7 @@
       "2026-09-02": 54,
       "2026-09-01": 0,
       "2026-10-31": 972,
-      "2026-10-30": 580,
-      "2026-12-27": 2
+      "2026-10-30": 580
     }
   },
   {
@@ -146,7 +143,7 @@
     "uptimeDay": "1.23%",
     "uptimeWeek": "0.71%",
     "uptimeMonth": "1.61%",
-    "uptimeYear": "35.38%",
+    "uptimeYear": "35.37%",
     "time": 406,
     "timeDay": 390,
     "timeWeek": 419,
@@ -388,7 +385,8 @@
       "2026-12-24": 1438,
       "2026-12-25": 1425,
       "2026-12-26": 1438,
-      "2026-12-27": 1378
+      "2026-12-27": 1423,
+      "2026-12-28": 1
     }
   },
   {
@@ -399,9 +397,9 @@
     "status": "down",
     "uptime": "99.44%",
     "uptimeDay": "0.00%",
-    "uptimeWeek": "43.48%",
-    "uptimeMonth": "86.99%",
-    "uptimeYear": "98.91%",
+    "uptimeWeek": "43.02%",
+    "uptimeMonth": "86.89%",
+    "uptimeYear": "98.90%",
     "time": 643,
     "timeDay": 582,
     "timeWeek": 560,
@@ -410,7 +408,8 @@
     "dailyMinutesDown": {
       "2026-08-11": 28,
       "2026-09-01": 23,
-      "2026-12-27": 1395,
+      "2026-12-28": 1,
+      "2026-12-27": 1440,
       "2026-12-26": 1440,
       "2026-12-25": 1440,
       "2026-12-24": 1422
@@ -433,7 +432,8 @@
     "timeMonth": 1135,
     "timeYear": 1344,
     "dailyMinutesDown": {
-      "2026-12-27": 1395,
+      "2026-12-28": 1,
+      "2026-12-27": 1440,
       "2026-12-26": 1440,
       "2026-12-25": 1440,
       "2026-12-24": 1440,
@@ -796,8 +796,7 @@
       "2026-01-01": 1440,
       "2025-12-31": 1440,
       "2025-12-30": 1440,
-      "2025-12-29": 1440,
-      "2025-12-28": 1440
+      "2025-12-29": 1440
     }
   },
   {
@@ -807,9 +806,9 @@
     "slug": "tiab-octane-api",
     "status": "up",
     "uptime": "99.61%",
-    "uptimeDay": "99.88%",
-    "uptimeWeek": "99.98%",
-    "uptimeMonth": "99.94%",
+    "uptimeDay": "100.00%",
+    "uptimeWeek": "100.00%",
+    "uptimeMonth": "99.95%",
     "uptimeYear": "99.74%",
     "time": 1547,
     "timeDay": 409,
@@ -837,8 +836,7 @@
       "2026-07-13": 51,
       "2026-08-18": 92,
       "2026-09-16": 27,
-      "2026-12-16": 24,
-      "2026-12-27": 2
+      "2026-12-16": 24
     }
   },
   {
@@ -851,7 +849,7 @@
     "uptimeDay": "100.00%",
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
-    "uptimeYear": "13.34%",
+    "uptimeYear": "13.35%",
     "time": 130,
     "timeDay": 204,
     "timeWeek": 138,
@@ -1173,8 +1171,7 @@
       "2026-01-01": 1440,
       "2025-12-31": 1440,
       "2025-12-30": 1440,
-      "2025-12-29": 1440,
-      "2025-12-28": 1440
+      "2025-12-29": 1440
     }
   },
   {
