@@ -1,7 +1,7 @@
 url: https://octane.telcoinabox.com/tiab/Login
-status: up
-code: 403
-responseTime: 98
-lastUpdated: 2026-12-29T19:37:56.442Z
+status: down
+code: 200
+responseTime: 537
+lastUpdated: 2026-12-29T19:39:47.688Z
 startTime: 2024-12-28T00:23:00.403Z
 generator: Upptime <https://github.com/upptime/upptime>
