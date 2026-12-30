@@ -42,19 +42,20 @@
     "url": "https://myportal.symbionetworks.com",
     "icon": "https://icons.duckduckgo.com/ip3/myportal.symbionetworks.com.ico",
     "slug": "symbio-connect-my-portal",
-    "status": "up",
-    "uptime": "99.99%",
-    "uptimeDay": "100.00%",
-    "uptimeWeek": "99.83%",
-    "uptimeMonth": "99.96%",
+    "status": "down",
+    "uptime": "99.98%",
+    "uptimeDay": "99.60%",
+    "uptimeWeek": "99.94%",
+    "uptimeMonth": "99.95%",
     "uptimeYear": "100.00%",
-    "time": 1920,
-    "timeDay": 1810,
-    "timeWeek": 1758,
-    "timeMonth": 1861,
-    "timeYear": 2001,
+    "time": 1918,
+    "timeDay": 1690,
+    "timeWeek": 1761,
+    "timeMonth": 1853,
+    "timeYear": 1998,
     "dailyMinutesDown": {
-      "2026-12-23": 17
+      "2026-12-23": 17,
+      "2026-12-30": 6
     }
   },
   {
@@ -62,19 +63,20 @@
     "url": "https://api.symbionetworks.com/v3/common/titles",
     "icon": "https://icons.duckduckgo.com/ip3/api.symbionetworks.com.ico",
     "slug": "symbio-api",
-    "status": "up",
+    "status": "down",
     "uptime": "100.00%",
-    "uptimeDay": "100.00%",
-    "uptimeWeek": "99.84%",
-    "uptimeMonth": "99.96%",
+    "uptimeDay": "99.61%",
+    "uptimeWeek": "99.94%",
+    "uptimeMonth": "99.95%",
     "uptimeYear": "100.00%",
     "time": 719,
-    "timeDay": 641,
-    "timeWeek": 636,
+    "timeDay": 642,
+    "timeWeek": 639,
     "timeMonth": 635,
     "timeYear": 731,
     "dailyMinutesDown": {
-      "2026-12-23": 17
+      "2026-12-23": 17,
+      "2026-12-30": 6
     }
   },
   {
@@ -82,15 +84,15 @@
     "url": "https://portal.advancedpbx.com.au/portal/",
     "icon": "https://icons.duckduckgo.com/ip3/portal.advancedpbx.com.au.ico",
     "slug": "advance-pbx-portal",
-    "status": "up",
+    "status": "down",
     "uptime": "99.60%",
-    "uptimeDay": "100.00%",
-    "uptimeWeek": "100.00%",
+    "uptimeDay": "99.95%",
+    "uptimeWeek": "99.99%",
     "uptimeMonth": "100.00%",
     "uptimeYear": "99.20%",
     "time": 831,
     "timeDay": 696,
-    "timeWeek": 824,
+    "timeWeek": 830,
     "timeMonth": 800,
     "timeYear": 824,
     "dailyMinutesDown": {
@@ -130,7 +132,8 @@
       "2026-09-02": 54,
       "2026-09-01": 0,
       "2026-10-31": 972,
-      "2026-10-30": 580
+      "2026-10-30": 580,
+      "2026-12-30": 1
     }
   },
   {
@@ -138,17 +141,17 @@
     "url": "https://octane.telcoinabox.com/tiab/Login",
     "icon": "https://icons.duckduckgo.com/ip3/octane.telcoinabox.com.ico",
     "slug": "octane-tiab",
-    "status": "down",
-    "uptime": "67.49%",
-    "uptimeDay": "0.40%",
-    "uptimeWeek": "0.62%",
+    "status": "up",
+    "uptime": "67.48%",
+    "uptimeDay": "0.45%",
+    "uptimeWeek": "0.51%",
     "uptimeMonth": "1.63%",
-    "uptimeYear": "34.83%",
+    "uptimeYear": "34.81%",
     "time": 413,
-    "timeDay": 393,
-    "timeWeek": 403,
-    "timeMonth": 450,
-    "timeYear": 516,
+    "timeDay": 359,
+    "timeWeek": 400,
+    "timeMonth": 447,
+    "timeYear": 515,
     "dailyMinutesDown": {
       "2026-12-16": 1436,
       "2026-12-15": 1440,
@@ -388,7 +391,7 @@
       "2026-12-27": 1423,
       "2026-12-28": 1434,
       "2026-12-29": 1435,
-      "2026-12-30": 1
+      "2026-12-30": 95
     }
   },
   {
@@ -405,7 +408,7 @@
     "time": 643,
     "timeDay": 593,
     "timeWeek": 568,
-    "timeMonth": 589,
+    "timeMonth": 587,
     "timeYear": 627,
     "dailyMinutesDown": {
       "2026-08-11": 28,
@@ -434,7 +437,7 @@
     "timeMonth": 1132,
     "timeYear": 1342,
     "dailyMinutesDown": {
-      "2026-12-30": 1,
+      "2026-12-30": 96,
       "2026-12-29": 1440,
       "2026-12-28": 1440,
       "2026-12-27": 1440,
@@ -806,17 +809,17 @@
     "url": "https://api-octane.telcoinabox.com.au",
     "icon": "https://icons.duckduckgo.com/ip3/api-octane.telcoinabox.com.au.ico",
     "slug": "tiab-octane-api",
-    "status": "up",
+    "status": "down",
     "uptime": "99.61%",
-    "uptimeDay": "100.00%",
+    "uptimeDay": "99.97%",
     "uptimeWeek": "100.00%",
     "uptimeMonth": "99.95%",
     "uptimeYear": "99.74%",
-    "time": 1486,
-    "timeDay": 408,
-    "timeWeek": 422,
-    "timeMonth": 693,
-    "timeYear": 1344,
+    "time": 1484,
+    "timeDay": 365,
+    "timeWeek": 419,
+    "timeMonth": 689,
+    "timeYear": 1342,
     "dailyMinutesDown": {
       "2026-01-14": 36,
       "2026-01-20": 186,
@@ -838,7 +841,8 @@
       "2026-07-13": 51,
       "2026-08-18": 92,
       "2026-09-16": 27,
-      "2026-12-16": 24
+      "2026-12-16": 24,
+      "2026-12-30": 0
     }
   },
   {
@@ -851,7 +855,7 @@
     "uptimeDay": "100.00%",
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
-    "uptimeYear": "13.90%",
+    "uptimeYear": "13.92%",
     "time": 130,
     "timeDay": 157,
     "timeWeek": 136,
